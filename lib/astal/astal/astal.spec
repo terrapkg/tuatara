@@ -1,7 +1,7 @@
 
-%global commit b7aaf4ce69ebb3c5b1818d524e04b23bc755a97d
+%global commit c1d07137bddac97ddbbfd05a3f7aadd61436c5bc
 %global shortcommit %{sub %commit 1 7}
-%global commit_date 20261109
+%global commit_date 20261129
 
 Name:			astal
 Version:		0^%commit_date.%shortcommit
