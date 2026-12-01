@@ -1,6 +1,6 @@
-%global commit fb93d53452290a7d3baa471e0e527e2a81e3411d
+%global commit d18edaa2992e9caf2968d44b5fb8bec52ebd1e66
 %global ver 1.8.71
-%global commit_date 20261129
+%global commit_date 20261201
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
 
 Name:          tdlib-nightly
