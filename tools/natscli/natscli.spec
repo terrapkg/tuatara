@@ -1,7 +1,7 @@
 # https://github.com/nats-io/natscli
 %global goipath         github.com/nats-io/natscli
-%global commit          462b0bce211fc9ab92da294afc5235b9362bd0cf
-%global commit_date     20261126
+%global commit          65bd301ef58cb4f946c71521a67c950c2953cf2c
+%global commit_date     20261202
 %global shortcommit     %{sub %{commit} 1 7}
 
 %gometa -f
