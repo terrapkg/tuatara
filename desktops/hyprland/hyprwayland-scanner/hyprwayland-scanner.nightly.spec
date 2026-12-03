@@ -2,9 +2,9 @@
 
 %global realname hyprwayland-scanner
 %global ver 0.4.6
-%global commit 62e62c1ca23da17612c6890d4ad2064f575643db
+%global commit 8878ccd08042c994c55bf9dcf07ad1bf89c44530
 %global shortcommit %{sub %commit 1 7}
-%global commit_date 20260815
+%global commit_date 20261203
 
 Name:           %realname.nightly
 Version:        %ver^%{commit_date}git.%shortcommit

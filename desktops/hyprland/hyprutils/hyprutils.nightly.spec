@@ -3,8 +3,8 @@
 %global realname hyprutils
 %global ver 0.14.4
 
-%global commit 1bcbf83d34e4679f534ed4fac5ac4d7a683df3d8
-%global commit_date 20261120
+%global commit 26054af5aaf26151eb949fde939303d88241195c
+%global commit_date 20261203
 %global shortcommit %{sub %commit 1 7}
 
 Name:           %realname.nightly
