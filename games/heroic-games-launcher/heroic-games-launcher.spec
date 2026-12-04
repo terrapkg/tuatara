@@ -3,12 +3,12 @@
 %global appid com.heroicgameslauncher.hgl
 %global shortname heroic
 %global legendary_version 0.21.1
-%global gogdl_version 1.4.0
+%global gogdl_version 1.4.1
 %global nile_version 1.2.0
 %global comet_version 0.4.1
 
 Name:          %{shortname}-games-launcher
-Version:       3.0.0.beta.1
+Version:       3.0.0.beta.2
 Release:       1%{?dist}
 Summary:       A games launcher for GOG, Amazon, and Epic Games
 License:       GPL-3.0-only AND MIT AND BSD-3-Clause
