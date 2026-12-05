@@ -5,7 +5,7 @@
 %global crate anda
 
 Name:           anda
-Version:        0.8.17
+Version:        0.8.18
 Release:        1%{?dist}
 Summary:        Andaman Build toolchain
 SourceLicense:  MIT
