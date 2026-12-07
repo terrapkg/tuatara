@@ -1,8 +1,8 @@
-%global commit 98331cf77362fc9349db228ee3c8a04dd2eb6dcb
+%global commit 9df536f3b54afcfeb7f86ba7953b06ad5041ae3a
 %global debug_package %{nil}
 %global modulename logitech-rs50-linux-driver
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
-%global commitdate 20261201
+%global commitdate 20261207
 
 Name:           dkms-%{modulename}
 Version:        1.0^%{commitdate}git.%{shortcommit}
