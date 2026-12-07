@@ -1,11 +1,11 @@
-%global satm_version    1.2.0
-%global kiritan_version 1.1.2
+%global satm_version    1.2.1
+%global kiritan_version 1.1.3
 
 %undefine __brp_mangle_shebangs
 #global rustflags_opt_level 3
 
 Name:           subatomic
-Version:        1.1.5
+Version:        1.1.8
 Release:        1%{?dist}
 Summary:        A modern package delivery system
 SourceLicense:  AGPL-3.0-or-later
