@@ -1,8 +1,8 @@
 %undefine __brp_mangle_shebangs
 
-%global latest_stable_version v0.1.13
-%global commit 6479125b879af8c52b1df061dcbe5d37ee34d73b
-%global commit_date 20261205
+%global latest_stable_version v0.1.14
+%global commit c1c461d0dec9c4eecee59d1072d12744e156994e
+%global commit_date 20261207
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
 %global buildnum %(printf '%d' 0x%{shortcommit})
 %global electron_version %{latest_stable_version}-nightly.%{commit_date}.%{buildnum}
