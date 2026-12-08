@@ -14,7 +14,7 @@ ExclusiveArch:  x86_64 aarch64
 %global appid ai.opencode.opencode
 
 Name:			opencode
-Version:		2.4.5
+Version:		2.4.6
 Release:		1%{?dist}
 Summary:		Open source AI coding agent for the terminal, IDE, and desktop
 License:		MIT
