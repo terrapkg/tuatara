@@ -1,10 +1,10 @@
 #? https://src.fedoraproject.org/rpms/hyprutils/blob/rawhide/f/hyprutils.spec
 
 %global realname hyprutils
-%global ver 0.14.4
+%global ver 0.14.5
 
-%global commit 26054af5aaf26151eb949fde939303d88241195c
-%global commit_date 20261203
+%global commit 464a0346f0bd421e0c0df68f1200f247dd6a9c0d
+%global commit_date 20261208
 %global shortcommit %{sub %commit 1 7}
 
 Name:           %realname.nightly
