@@ -1,4 +1,4 @@
-%global metainfo_commit 903f2db79224057412b2f0eeb817be3a0ebb2c4c
+%global metainfo_commit 040a4bb0c7b4fb6f44e7caafa26a89ddee89fe82
 
 Name:			proton-vpn-gtk-app
 Version:		4.21.0
