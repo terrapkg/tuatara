@@ -6,7 +6,7 @@
 %bcond_with tests
 
 Name:           apparmor
-Version:        6.0.0~alpha4
+Version:        6.0.0~alpha5
 Release:        1%{?dist}
 Summary:        AppArmor userspace components
 
