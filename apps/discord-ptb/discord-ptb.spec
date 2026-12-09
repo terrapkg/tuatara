@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 
 Name:           discord-ptb
-Version:        1.0.231
+Version:        1.0.232
 Release:        1%{?dist}
 Summary:        Free Voice and Text Chat for Gamers.
 URL:            https://discord.com
