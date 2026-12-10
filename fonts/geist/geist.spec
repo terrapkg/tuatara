@@ -1,4 +1,4 @@
-%global ver v1.9.2
+%global ver v1.10.0
 
 Name:		    geist-font
 Version:	    %(echo %ver | sed 's/^geist@//')
