@@ -8,7 +8,7 @@
 %global comet_version 0.4.1
 
 Name:          %{shortname}-games-launcher
-Version:       3.0.0.beta.2
+Version:       3.0.0.beta.3
 Release:       1%{?dist}
 Summary:       A games launcher for GOG, Amazon, and Epic Games
 License:       GPL-3.0-only AND MIT AND BSD-3-Clause
