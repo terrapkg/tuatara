@@ -1,8 +1,8 @@
 %global ver 1.7.2
 
-%global commit          ae4db8dbcc10662e5f63900b781e77905d3f5e61
+%global commit          871f396971994d715a911d465542c7bc9a03f413
 %global shortcommit     %(c=%{commit}; echo ${c:0:7})
-%global commitdate      20261210
+%global commitdate      20261212
 
 Name:   	noctalia-greeter
 Version:	%{ver}^%{commitdate}git.%{shortcommit}

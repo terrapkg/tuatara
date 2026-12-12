@@ -1,4 +1,4 @@
-%global commit 2f1c682bc2443198540ddf5eca5e863b65489fb5
+%global commit 90c60853de95b1131cb560f443e429b22950bf1f
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
 %global fulldate 2026-12-10
 %global commit_date %(echo %{fulldate} | sed 's/-//g')
