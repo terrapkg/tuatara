@@ -1,7 +1,7 @@
 %define debug_package %{nil}
 
 Name:           lua-language-server
-Version:        3.19.3
+Version:        3.19.4
 Release:        1%{?dist}
 License:        MIT
 URL:            https://luals.github.io/
