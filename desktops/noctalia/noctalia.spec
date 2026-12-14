@@ -1,9 +1,9 @@
 %global debug_package   %{nil}
 
-%global ver 5.7.0
+%global ver 5.8.0
 
 Name:   	noctalia
-Version:	5.7.0
+Version:	5.8.0
 Release:	1%{?dist}
 Summary:	A sleek, customizable desktop shell crafted for Wayland
 
