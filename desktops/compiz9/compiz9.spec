@@ -1,9 +1,9 @@
-%define _ubuntu_rel 25.10.20250930-0ubuntu3
+%define _ubuntu_rel 20.04.20200211-0ubuntu1
 %global _hardened_build 0
 
 Name:           compiz9
-Version:        0.9.14.2
-Release:        3%?dist
+Version:        0.9.14.1
+Release:        1%{?dist}
 Summary:        OpenGL window and compositing manager 0.9.X.X series
 
 License:        GPL-2.0-or-later AND LGPL-2.0-or-later AND MIT
