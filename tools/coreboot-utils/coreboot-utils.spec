@@ -1,5 +1,5 @@
 Name:           coreboot-utils
-Version:        26.09
+Version:        26.12
 Release:        1%{?dist}
 Summary:        Various coreboot utilities
 URL:            https://doc.coreboot.org
