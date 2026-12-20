@@ -1,9 +1,9 @@
 %global forgeurl https://gitlab.com/ubports/development/core/lomiri
-%global commit fdba5843bd7a84ed7d84f72ba29507757d2b35b7
+%global commit 76274d9eea9081a886f8ca03538da33788b447e1
 %forgemeta
 
 Name:          lomiri
-Version:       0.6.2
+Version:       0.6.90
 Release:       1%{?dist}
 Summary:       A convergent desktop environment by Ubports
 
