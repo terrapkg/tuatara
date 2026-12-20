@@ -1,9 +1,9 @@
 %global forgeurl https://gitlab.com/ubports/development/core/lomiri-schemas
-%global commit 8faee58c2fdd8b531dcae67430475912d4cb9243
+%global commit a35f081f91532b93382db1910a3a8d74d7ba00a5
 %forgemeta
 
 Name:       lomiri-schemas
-Version:    0.1.13
+Version:    0.1.14
 Release:    1%{?dist}
 Summary:    Configuration schemas for lomiri
 License:    LGPL-2.0-or-later
