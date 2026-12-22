@@ -1,4 +1,4 @@
-%global commit eac6a947df70141706bf39c5c26455aed94019ed
+%global commit fd411b293e2cc1772dee984b5e304e6cf07a434b
 %global commit_date 20261222
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
 
