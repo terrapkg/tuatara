@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 
 Name:           discord-canary
-Version:        1.0.2597
+Version:        1.0.2598
 Release:        1%{?dist}
 Summary:        Free Voice and Text Chat for Gamers
 URL:            discord.com
