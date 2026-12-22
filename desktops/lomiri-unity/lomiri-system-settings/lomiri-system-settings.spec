@@ -1,5 +1,5 @@
 %global forgeurl https://gitlab.com/ubports/development/core/lomiri-system-settings
-%global commit 0c22b497ff795c6aa3d0b631177dad7efca68b81
+%global commit c8084e060ec16575e9ccc52369d30ea7e6d9e9f0
 %forgemeta
 
 Name:       lomiri-system-settings
