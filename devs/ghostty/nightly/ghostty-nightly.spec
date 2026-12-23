@@ -1,6 +1,6 @@
-%global commit 5123a918e0fcac363bbeeb8fbb906a72eaa7a6d8
+%global commit d898337d17433100ae042a47a91934160f80c758
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
-%global fulldate 2026-12-21
+%global fulldate 2026-12-23
 %global commit_date %(echo %{fulldate} | sed 's/-//g')
 %global public_key RWQlAjJC23149WL2sEpT/l0QKy7hMIFhYdQOFy0Z7z7PbneUgvlsnYcV
 %global ver 1.4.1
