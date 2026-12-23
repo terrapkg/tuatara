@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 
 Name:           discord
-Version:        1.0.176
+Version:        1.0.177
 Release:        1%{?dist}
 Summary:        Free Voice and Text Chat for Gamers
 URL:            https://discord.com
