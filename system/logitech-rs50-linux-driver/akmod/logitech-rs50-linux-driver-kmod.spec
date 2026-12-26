@@ -7,8 +7,8 @@
 %global debug_package %{nil}
 %endif
 
-%global commit 0fab7b02545dccf277f98bb534d083f028410ea8
-%global commitdate 20261225
+%global commit 792f320f201a5d46587d4b254095d5c00c246902
+%global commitdate 20261226
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
 %global modulename logitech-rs50-linux-driver
 
