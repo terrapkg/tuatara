@@ -9,8 +9,8 @@
 # GLIBCXX_ASSERTIONS is known to break RPCS3
 %global build_cflags %(echo "%{__build_flags_lang_c}" | sed 's|-Wp,-D_GLIBCXX_ASSERTIONS ||g') %{?_distro_extra_cflags}
 %global build_cxxflags %(echo "%{__build_flags_lang_cxx}" | sed 's|-Wp,-D_GLIBCXX_ASSERTIONS ||g') %{?_distro_extra_cflags}
-%global commit 1d1f4711ccb33c471c3ea97f2079242e16aeced4
-%global ver 0.0.44-20787
+%global commit 87c3b58b0e41e6a70dccdecb1c4ce610c0975156
+%global ver 0.0.44-20788
 
 Name:           rpcs3
 Version:        %(echo %{ver} | sed 's/-/^/g')
