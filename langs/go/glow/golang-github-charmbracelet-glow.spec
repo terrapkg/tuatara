@@ -3,7 +3,7 @@
 
 # https://github.com/charmbracelet/glow
 %global goipath         github.com/charmbracelet/glow
-Version:                3.1.0
+Version:                3.1.1
 
 %gometa -f
 
