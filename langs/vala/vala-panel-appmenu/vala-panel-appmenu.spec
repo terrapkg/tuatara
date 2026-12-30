@@ -1,5 +1,5 @@
 %global forgeurl https://gitlab.com/vala-panel-project/vala-panel-appmenu
-%global commit b2fd1285a141e2456247fd6ad8f3fd69016e6db3
+%global commit 29fceb522a3a84ec7afcd21c9f2c61c5c3f1637e
 %forgemeta
 
 Name:    vala-panel-appmenu
