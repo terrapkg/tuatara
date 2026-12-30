@@ -1,6 +1,6 @@
-%global commit 5bc01b9d7e40d809cbf69cde049744cb6b22348f
+%global commit 8708ecd0efce4f1a31db99afefdba43d3ce9f23e
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
-%global commitdate 20261228
+%global commitdate 20261230
 %global debug_package %{nil}
 
 Name:           libtrueforce

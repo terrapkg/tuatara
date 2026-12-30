@@ -7,8 +7,8 @@
 %global debug_package %{nil}
 %endif
 
-%global commit de1cd51a66d31cf1030208aa62de6837121fe498
-%global commitdate 20261223
+%global commit f18b0044537d6d2bfcf699fadfb8f3a7c1c4bf89
+%global commitdate 20261230
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
 %global modulename nct6687d
 

@@ -1,6 +1,6 @@
-%global commit b39587c621df268ef8aaa94171b7c968069acfe5
+%global commit 071ad3ef7eb1a8c1a59bb4690c1d56c2e6381f89
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
-%global commitdate 20261228
+%global commitdate 20261230
 %global ver 0.6.2
 %define buildforkernels akmod
 %global debug_package %{nil}
