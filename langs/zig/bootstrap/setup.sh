@@ -1,6 +1,6 @@
 #!/usr/bin/bash
 
-version=0.18.0-dev.2051+779ca78e4
+version=0.18.0-dev.2060+b37ec0cd4
 
 mirrors=()
 
