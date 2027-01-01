@@ -1,7 +1,7 @@
 %global appid io.github.rfrench3.bazzite-updater
 
 Name:           bazzite-updater
-Version:        1.5.2
+Version:        1.5.3
 Release:        1%{?dist}
 Summary:        Update your system
 
