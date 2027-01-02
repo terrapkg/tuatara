@@ -1,8 +1,8 @@
 %global csrc_commit 561b417c65791cd8356b5f73620914ceff845d10
-%global commit 5942964b9850e36c324115105beb1cf986c953b7
+%global commit 6d1162402a0921529a1f947026a4fa6b0674dd63
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
 %global ver 2.4.5
-%global commit_date 20270101
+%global commit_date 20270102
 %global debug_package %nil
 
 Name:			nim-nightly
